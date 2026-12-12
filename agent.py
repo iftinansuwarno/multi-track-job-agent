@@ -1,11 +1,11 @@
 import os
 import json
+import time
 import requests
 from datetime import datetime
 from pydantic import BaseModel
 from google import genai
 
-# 1. Konfigurasi API Key (diambil dari GitHub Secrets / Environment Variables)
 SERPER_API_KEY = os.environ["SERPER_API_KEY"]
 GEMINI_API_KEY = os.environ["GEMINI_API_KEY"]
 
@@ -26,8 +26,7 @@ def search_jobs(query: str) -> list[dict]:
         "X-API-KEY": SERPER_API_KEY,
         "Content-Type": "application/json",
     }
-    # tbs="qdr:w" membatasi hasil pencarian hanya 1 minggu terakhir agar selalu fresh
-    payload = {"q": query, "num": 5, "tbs": "qdr:w"}
+    payload = {"q": query, "num": 4, "tbs": "qdr:w"}
     resp = requests.post(url, headers=headers, json=payload, timeout=20)
     resp.raise_for_status()
     return resp.json().get("organic", [])
@@ -51,6 +50,9 @@ def evaluate_job(job: dict, track: dict, profile: dict) -> JobEvaluation:
     3. Write a concise 1-sentence reason why it fits (or what is missing).
     4. Write a 1-sentence tailored resume hook connecting her experience to this role.
     """
+
+    # Jeda 5 detik agar aman di bawah batas 15 RPM Free Tier
+    time.sleep(5)
 
     response = client.models.generate_content(
         model="gemini-3.5-flash-lite",
@@ -110,7 +112,6 @@ def main():
     with open("daily_matches.md", "w", encoding="utf-8") as f:
         f.write(report)
 
-    # Tampilkan juga langsung di GitHub Actions Job Summary
     summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
     if summary_path:
         with open(summary_path, "a", encoding="utf-8") as sf:
