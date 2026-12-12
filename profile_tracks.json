@@ -1,34 +1,50 @@
 {
   "candidate_name": "Iftinan Suwarno",
-  "target_locations": ["Netherlands", "Remote", "Hybrid"],
-  "languages": ["English"],
+  "experience_years": "3-5 years (Mid-level / Specialist / Associate — NO Manager/Director/VP roles)",
+  "work_authorization": [
+    "Unrestricted work eligibility in the Netherlands (no sponsorship limit)",
+    "Unrestricted work eligibility in Indonesia",
+    "International organizations / multilateral development banks (World Bank, ADB, UN, international NGOs) regardless of location"
+  ],
+  "excluded_locations_and_levels": [
+    "General US-based corporate or university roles (NOT eligible in the US except NGOs, World Bank, ADB)",
+    "Senior Manager, Head of, Director, VP, or C-level positions"
+  ],
   "tracks": [
     {
-      "id": "learning_development",
-      "name": "Learning & Development / Instructional Design",
+      "id": "learning_org_dev",
+      "name": "Learning & Development, Organizational Development & Curriculum",
       "search_queries": [
-        "site:linkedin.com/jobs/view (\"Instructional Designer\" OR \"Learning and Development\" OR \"Learning Experience Designer\") (\"Netherlands\" OR \"Remote\")",
-        "site:boards.greenhouse.io (\"Instructional Designer\" OR \"Learning Specialist\") (\"Netherlands\" OR \"Remote\")"
+        "(\"Learning and Development\" OR \"Organizational Development\" OR \"Instructional Designer\" OR \"Curriculum Developer\") (\"Netherlands\" OR \"Indonesia\") (\"apply\" OR \"vacancy\" OR \"vacature\" OR \"careers\") -Manager -Director",
+        "(site:academictransfer.com OR site:undutchables.nl OR site:boards.greenhouse.io OR site:jobs.lever.co) (\"Learning\" OR \"Education\" OR \"Curriculum\" OR \"Instructional\") (\"Netherlands\" OR \"Indonesia\") -Manager"
       ],
-      "core_strengths": "MS in Education (JHU), RAG-optimized knowledge bases, Canvas/Workday LMS, ADDIE, UDL, Bloom's Taxonomy, AI-assisted curriculum design."
+      "core_strengths": "MS in Education (JHU), 3-5 years experience in curriculum development, ADDIE, UDL, Bloom's Taxonomy, RAG knowledge bases, Canvas/Workday LMS, and organizational training programs."
     },
     {
-      "id": "supply_chain_ops",
-      "name": "Supply Chain Training & Operations",
+      "id": "supply_chain_junior",
+      "name": "Junior Supply Chain & Supply Chain Medewerker",
       "search_queries": [
-        "site:linkedin.com/jobs/view (\"Supply Chain\" AND (\"Training\" OR \"Enablement\" OR \"Operations\" OR \"LMS\")) (\"Netherlands\" OR \"Remote\")",
-        "site:jobs.lever.co (\"Supply Chain\" OR \"Operations Enablement\") (\"Netherlands\" OR \"Remote\")"
+        "(\"Junior Supply Chain\" OR \"Supply Chain Medewerker\" OR \"Supply Chain Coordinator\" OR \"Logistics Medewerker\") (\"Netherlands\" OR \"Nederland\" OR \"Indonesia\") (\"vacature\" OR \"vacancy\" OR \"apply\") -Manager",
+        "(\"Supply Chain\" AND (\"SAP\" OR \"Coordinator\" OR \"Specialist\")) (\"Netherlands\" OR \"Indonesia\") (\"careers\" OR \"jobs\" OR \"vacature\") -Manager -Director"
       ],
-      "core_strengths": "Role-based SAP Fiori training pathways, Workday LMS adoption tracking, closing supply chain skill gaps, cross-functional program coordination."
+      "core_strengths": "3-5 years operational experience, role-based SAP Fiori supply chain training pathways, Workday LMS adoption tracking, accounts receivable/inventory coordination, and cross-functional logistics support."
     },
     {
-      "id": "customer_service_ops",
-      "name": "Customer Operations & Client Success",
+      "id": "school_admin_ngo",
+      "name": "School Administration & International NGO / MDB Programs (World Bank, ADB)",
       "search_queries": [
-        "site:linkedin.com/jobs/view (\"Customer Success\" OR \"Customer Operations\" OR \"Client Operations\") (\"Netherlands\" OR \"Remote\")",
-        "site:boards.greenhouse.io (\"Customer Success\" OR \"Customer Support Specialist\") (\"Netherlands\" OR \"Remote\")"
+        "(\"School Administrator\" OR \"Academic Coordinator\" OR \"Administrative Officer\" OR \"Program Coordinator\") (\"International School\" OR \"University\" OR \"NGO\") (\"Netherlands\" OR \"Indonesia\") (\"vacancy\" OR \"vacature\" OR \"careers\") -Director",
+        "(site:worldbank.org OR site:adb.org OR site:reliefweb.int OR site:impactpool.org) (\"Education\" OR \"Training\" OR \"Operations\" OR \"Coordinator\") (\"Indonesia\" OR \"Netherlands\" OR \"Remote\") -Director"
       ],
-      "core_strengths": "Accounts receivable & client communication, reducing service complaint rates from 75% to 20%, Salesforce donor/client engagement, dispute resolution."
+      "core_strengths": "MS in Education (JHU), school & academic administration, cross-institutional event coordination (World Bank visit, KJRI), grant/donor operations in Salesforce, and Rp 8.84M+ community project stewardship."
+    },
+    {
+      "id": "horeca_hospitality",
+      "name": "Horeca & Hospitality Operations (Netherlands)",
+      "search_queries": [
+        "(\"Horeca\" OR \"Hospitality\" OR \"Front Office\" OR \"Guest Relations\" OR \"Barista\" OR \"Operations Medewerker\") (\"Netherlands\" OR \"Amsterdam\" OR \"Rotterdam\" OR \"Utrecht\" OR \"Tilburg\") (\"vacature\" OR \"vacancy\" OR \"apply\") -Manager"
+      ],
+      "core_strengths": "Strong client-facing communication, fast-paced customer operations, complaint resolution (reduced complaint rate from 75% to 20%), English fluency, and basic Dutch proficiency."
     }
   ]
 }
