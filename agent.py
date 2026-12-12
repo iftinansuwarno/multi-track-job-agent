@@ -3,8 +3,10 @@ import json
 import time
 import requests
 from datetime import datetime
+from typing import Optional
 from pydantic import BaseModel
 from google import genai
+from google.genai.errors import APIError
 
 SERPER_API_KEY = os.environ["SERPER_API_KEY"]
 GEMINI_API_KEY = os.environ["GEMINI_API_KEY"]
@@ -32,7 +34,7 @@ def search_jobs(query: str) -> list[dict]:
     return resp.json().get("organic", [])
 
 
-def evaluate_job(job: dict, track: dict, profile: dict) -> JobEvaluation:
+def evaluate_job(job: dict, track: dict, profile: dict) -> Optional[JobEvaluation]:
     prompt = f"""
     You are a strict career matcher evaluating a search result for {profile['candidate_name']}.
     Experience Level: {profile['experience_years']}
@@ -56,18 +58,29 @@ def evaluate_job(job: dict, track: dict, profile: dict) -> JobEvaluation:
     6. Write a 1-sentence tailored resume hook connecting her experience to this role.
     """
 
-    # Jeda 5 detik agar tetap aman di bawah batas 15 RPM Free Tier
-    time.sleep(5)
-
-    response = client.models.generate_content(
-        model="gemini-3.5-flash-lite",
-        contents=prompt,
-        config={
-            "response_mime_type": "application/json",
-            "response_schema": JobEvaluation,
-        },
-    )
-    return JobEvaluation.model_validate_json(response.text)
+    max_retries = 3
+    for attempt in range(1, max_retries + 1):
+        # Jeda dasar 5 detik agar aman dari batas RPM Free Tier
+        time.sleep(5)
+        try:
+            response = client.models.generate_content(
+                model="gemini-3.5-flash-lite",
+                contents=prompt,
+                config={
+                    "response_mime_type": "application/json",
+                    "response_schema": JobEvaluation,
+                },
+            )
+            return JobEvaluation.model_validate_json(response.text)
+        except APIError as e:
+            print(f"Warning: Gemini APIError on attempt {attempt}/{max_retries} for '{job.get('title', '')}': {e}")
+            if attempt < max_retries:
+                backoff = attempt * 8
+                print(f"Retrying in {backoff}s...")
+                time.sleep(backoff)
+            else:
+                print("Skipping this item after max retries.")
+                return None
 
 
 def main():
@@ -92,7 +105,7 @@ def main():
                 seen_titles.add(title_key)
 
                 evaluation = evaluate_job(item, track, profile)
-                if evaluation.is_relevant_job_posting and evaluation.fit_score >= 70:
+                if evaluation and evaluation.is_relevant_job_posting and evaluation.fit_score >= 70:
                     shortlist.append({
                         "title": title,
                         "link": link,
