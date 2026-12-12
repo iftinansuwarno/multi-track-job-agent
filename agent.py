@@ -34,8 +34,11 @@ def search_jobs(query: str) -> list[dict]:
 
 def evaluate_job(job: dict, track: dict, profile: dict) -> JobEvaluation:
     prompt = f"""
-    You are an expert career matcher evaluating a search result for {profile['candidate_name']}.
-    Target Locations: {', '.join(profile['target_locations'])}
+    You are a strict career matcher evaluating a search result for {profile['candidate_name']}.
+    Experience Level: {profile['experience_years']}
+    Work Authorization: {', '.join(profile['work_authorization'])}
+    STRICT EXCLUSIONS: {', '.join(profile['excluded_locations_and_levels'])}
+
     Candidate Track: {track['name']}
     Candidate Core Strengths: {track['core_strengths']}
 
@@ -44,14 +47,16 @@ def evaluate_job(job: dict, track: dict, profile: dict) -> JobEvaluation:
     Link: {job.get('link', '')}
     Snippet: {job.get('snippet', '')}
 
-    Tasks:
-    1. Determine if this is an actual open job posting (not a generic blog or login wall).
-    2. Score fit from 0 to 100 based on overlap with the candidate's strengths and target locations.
-    3. Write a concise 1-sentence reason why it fits (or what is missing).
-    4. Write a 1-sentence tailored resume hook connecting her experience to this role.
+    STRICT FILTERING RULES (Must follow):
+    1. If the job title or snippet indicates a Manager, Senior Manager, Director, Head of, or VP role, set fit_score to 0 and is_relevant_job_posting to false.
+    2. If the job is located in the United States, set fit_score to 0 and is_relevant_job_posting to false UNLESS the employer is an NGO, non-profit, the World Bank, or the Asian Development Bank (ADB).
+    3. Prioritize roles in the Netherlands, Indonesia, or eligible international organizations (NGO, World Bank, ADB).
+    4. Score fit from 0 to 100 based on overlap with her 3-5 years of experience and core strengths.
+    5. Write a concise 1-sentence reason why it fits.
+    6. Write a 1-sentence tailored resume hook connecting her experience to this role.
     """
 
-    # Jeda 5 detik agar aman di bawah batas 15 RPM Free Tier
+    # Jeda 5 detik agar tetap aman di bawah batas 15 RPM Free Tier
     time.sleep(5)
 
     response = client.models.generate_content(
@@ -70,6 +75,7 @@ def main():
         profile = json.load(f)
 
     seen_links = set()
+    seen_titles = set()
     shortlist = []
 
     for track in profile["tracks"]:
@@ -77,14 +83,18 @@ def main():
             results = search_jobs(query)
             for item in results:
                 link = item.get("link", "")
-                if not link or link in seen_links:
+                title = item.get("title", "Untitled Role").strip()
+                title_key = title.lower()
+
+                if not link or link in seen_links or title_key in seen_titles:
                     continue
                 seen_links.add(link)
+                seen_titles.add(title_key)
 
                 evaluation = evaluate_job(item, track, profile)
                 if evaluation.is_relevant_job_posting and evaluation.fit_score >= 70:
                     shortlist.append({
-                        "title": item.get("title", "Untitled Role"),
+                        "title": title,
                         "link": link,
                         "track": evaluation.matched_track,
                         "score": evaluation.fit_score,
