@@ -1,0 +1,38 @@
+name: Daily Multi-Track Job Agent
+
+on:
+  schedule:
+    - cron: '0 7 * * *' # 07:00 UTC (08:00 CET / 14:00 WIB)
+  workflow_dispatch:     # Bisa dijalankan manual lewat tombol di GitHub
+
+permissions:
+  contents: write
+
+jobs:
+  run-job-agent:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run Multi-Track Job Agent
+        env:
+          SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python agent.py
+
+      - name: Commit daily matches report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add daily_matches.md
+          git commit -m "chore: update daily job matches" || exit 0
+          git push
