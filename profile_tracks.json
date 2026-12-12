@@ -1,1 +1,34 @@
-
+{
+  "candidate_name": "Iftinan Suwarno",
+  "target_locations": ["Netherlands", "Remote", "Hybrid"],
+  "languages": ["English"],
+  "tracks": [
+    {
+      "id": "learning_development",
+      "name": "Learning & Development / Instructional Design",
+      "search_queries": [
+        "site:linkedin.com/jobs/view (\"Instructional Designer\" OR \"Learning and Development\" OR \"Learning Experience Designer\") (\"Netherlands\" OR \"Remote\")",
+        "site:boards.greenhouse.io (\"Instructional Designer\" OR \"Learning Specialist\") (\"Netherlands\" OR \"Remote\")"
+      ],
+      "core_strengths": "MS in Education (JHU), RAG-optimized knowledge bases, Canvas/Workday LMS, ADDIE, UDL, Bloom's Taxonomy, AI-assisted curriculum design."
+    },
+    {
+      "id": "supply_chain_ops",
+      "name": "Supply Chain Training & Operations",
+      "search_queries": [
+        "site:linkedin.com/jobs/view (\"Supply Chain\" AND (\"Training\" OR \"Enablement\" OR \"Operations\" OR \"LMS\")) (\"Netherlands\" OR \"Remote\")",
+        "site:jobs.lever.co (\"Supply Chain\" OR \"Operations Enablement\") (\"Netherlands\" OR \"Remote\")"
+      ],
+      "core_strengths": "Role-based SAP Fiori training pathways, Workday LMS adoption tracking, closing supply chain skill gaps, cross-functional program coordination."
+    },
+    {
+      "id": "customer_service_ops",
+      "name": "Customer Operations & Client Success",
+      "search_queries": [
+        "site:linkedin.com/jobs/view (\"Customer Success\" OR \"Customer Operations\" OR \"Client Operations\") (\"Netherlands\" OR \"Remote\")",
+        "site:boards.greenhouse.io (\"Customer Success\" OR \"Customer Support Specialist\") (\"Netherlands\" OR \"Remote\")"
+      ],
+      "core_strengths": "Accounts receivable & client communication, reducing service complaint rates from 75% to 20%, Salesforce donor/client engagement, dispute resolution."
+    }
+  ]
+}
