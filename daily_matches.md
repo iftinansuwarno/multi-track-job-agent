@@ -1,81 +1,66 @@
-# 🎯 Daily Job Matches (2026-12-23)
+# 🎯 Daily Job Matches (2026-12-24)
 
-### 1. [Instructional Designer, OSINT Training – TRM Academy](https://www.google.com/goto?url=CAESmAEBxCJF10MNHqKS_PDaOY6m505FZqfq57CExmbd6bpyjygNriJEBNDl4Sreh-WgeIzh_g6TzmnHwAtJu5OplsEwskZjSftfhx1oeLMfWqw6jEllzTwaTp-kYYwa_EDOdP8veUDMd4WWqZPfMxi5rNw6b696WSJ9tKSDUO4FkZGgCpM0neKri-xjhlLkMCVCkNyHaXGMEQBgDA&gsessionid=0uUIgkkK_DuwI4-RIWrejTjJF9rylqUxt4oSIhwcjPg3kYusoahOkA) — **95/100**
+### 1. [Instructional Designer, OSINT Training – TRM Academy](https://www.remotejobs.com/jobs/instructional-designer-osint-training-trm-academy-689aac20) — **95/100**
 - **Track:** Learning & Development, Organizational Development & Curriculum
-- **Why it fits:** This role directly matches Iftinan's expertise in instructional design and curriculum development, and is conveniently located in the Netherlands where she has unrestricted work authorization.
-- **Resume hook:** _Leveraging my MS in Education from JHU and 3-5 years of experience in instructional design, I apply frameworks like ADDIE and UDL to build high-impact specialized training programs._
+- **Why it fits:** This role is based in the Netherlands and directly targets an Instructional Designer for specialized curriculum training, aligning perfectly with Iftinan's expertise in instructional design and educational methodologies.
+- **Resume hook:** _Leveraging my MS in Education from Johns Hopkins and extensive experience in curriculum design, I apply evidence-based instructional frameworks to build engaging and impactful technical training programs._
 
-### 2. [Logistics Coordinator](https://careers.avantorsciences.com/logistics-coordinator/job/R-177110) — **92/100**
-- **Track:** Junior Supply Chain & Supply Chain Medewerker
-- **Why it fits:** This Amsterdam-based logistics coordinator role directly aligns with Iftinan's 3-5 years of operational supply chain and inventory coordination experience in the Netherlands.
-- **Resume hook:** _Bringing 3-5 years of cross-functional logistics and inventory coordination experience in the Netherlands to optimize warehouse operations and supply chain workflows at Avantor._
-
-### 3. [Programme Assistant – Indonesia](https://reliefweb.int/job/4243206/programme-assistant-indonesia) — **92/100**
+### 2. [OUCRU Indonesia Job Vacancy: Project Coordinator, Jakarta](https://www.google.com/goto?url=CAESjAEBxCJF15kUibZ1ed6cDKWQpEgDvlfJmDvy4NFDmlhTZKXwO03Ph65yNUlQUUNmzZxEWppcfZD2vvUZbplpXhuf85BfQlrBWAYsIfUeRNXEioGK3zJHS8uaGA3ZN1HtU2OXgzs-LyM2NXAxHiF9LdwUYzaLLPYl7bkaD9VtuKRHEkgbRlTYgDCUX1spOw&gsessionid=tDPi1ujtGKmNPVpk27rfm2WrbAduNDe3h2MVfWksKbHKEvthtOIYjA) — **90/100**
 - **Track:** School Administration & International NGO / MDB Programs
-- **Why it fits:** This Programme Assistant role in Indonesia directly matches her mid-level experience and expertise in administrative, logistical, and donor-related operations within international organizations.
-- **Resume hook:** _Leveraging my background in cross-institutional event coordination and grant operations, I provide seamless administrative, logistical, and financial support for international programs in Indonesia._
+- **Why it fits:** This project coordinator role in Jakarta aligns well with her 3-5 years of experience in program coordination, donor operations, and community project stewardship in Indonesia.
+- **Resume hook:** _Leveraging my extensive background in project administration and cross-institutional coordination in Indonesia, I am eager to drive impactful health and research programs as the Project Coordinator at OUCRU Indonesia._
 
-### 4. [Instructional Designer / Curriculum Developer - Jobs at vaayaa](https://www.google.com/goto?url=CAESgQEBxCJF198fpcE7ymf7QYeiStzGSGo0rXAprSymWKM_wY6NN5J8KNCIV8jXtadg6AEsvY_Vfaj7LJ4vF2RlF9bKTjIBIOVO5e2xruc_yliUlConuYP_-Jfst85XXPnAXVmC2oacu3YuNetBPFUyV5IhgQquQmCfJSxPq9lKvXP-yIU&gsessionid=0uUIgkkK_DuwI4-RIWrejTjJF9rylqUxt4oSIhwcjPg3kYusoahOkA) — **90/100**
+### 3. [14 barista vacatures in Rotterdam | 23 december 2026](https://www.google.com/goto?url=CAESiQEBxCJF1x2QQzR7_MxtSVql_jHt34vYjdgZ77dVqV6NYfTeiztbWRRq8p7nnddHWMgjqoITGN0iE9TtZZCK5sRSw-sjp6iCl9ZAj2JIgzP8j05K4KxCYIbRZhCr4lNWzXTnoTv963JHI8eq8EGHxUR1_nHf0PCl2gQ6GswcFXdhgMfPEDbSGtiYNQ&gsessionid=n2w698Sq5ZDMBNxG4rqunXUktnEeoYR8T0oDthweefuJ7rO7tl8wrw) — **90/100**
+- **Track:** Horeca & Hospitality Operations (Netherlands)
+- **Why it fits:** This barista and hospitality role in Rotterdam matches her track and requires client-facing communication and fast-paced customer operations in the Netherlands.
+- **Resume hook:** _Leverages 3-5 years of hospitality experience and strong customer service skills to deliver exceptional guest experiences and efficient daily operations as a Barista at Lebkov Rotterdam._
+
+### 4. [Instructional Designer / Curriculum Developer - Jobs at vaayaa](https://vaayaa.com/jobs/instructional-designer-curriculum-developer) — **85/100**
 - **Track:** Learning & Development, Organizational Development & Curriculum
-- **Why it fits:** This role directly aligns with Iftinan's expertise in instructional design and curriculum development using frameworks like ADDIE and Bloom's Taxonomy.
-- **Resume hook:** _Leveraging my MS in Education from Johns Hopkins University and extensive experience in curriculum design and LMS management, I am eager to craft engaging learning experiences as an Instructional Designer at vaayaa._
+- **Why it fits:** This role directly aligns with Iftinan's expertise in instructional design and curriculum development using evidence-based frameworks.
+- **Resume hook:** _Leveraging my MS in Education from JHU and 3+ years of experience in instructional design, I specialize in developing engaging curricula and digital learning content that drive organizational training goals._
 
-### 5. [Barista - Amsterdam - Hagen - Application](https://apply.workable.com/hagen/j/0571802E3A/apply/) — **90/100**
-- **Track:** Horeca & Hospitality Operations (Netherlands)
-- **Why it fits:** This Amsterdam-based barista role directly matches her hospitality track, customer-facing strengths, and location eligibility in the Netherlands.
-- **Resume hook:** _Leveraging strong client-facing communication and fast-paced customer operations experience in Amsterdam to deliver exceptional service and beverage quality as a Barista._
-
-### 6. [Dadawan hiring at new Utrecht location](https://www.facebook.com/dadawanfood/posts/utrecht-were-hiring-always-smiling-full-of-energy-and-ready-to-make-someones-day/1814233400701749/) — **90/100**
-- **Track:** Horeca & Hospitality Operations (Netherlands)
-- **Why it fits:** This role is a direct fit for her hospitality operations track in Utrecht, leveraging her client-facing skills and fast-paced customer service experience.
-- **Resume hook:** _Bringing 3-5 years of high-energy hospitality experience and a proven track record of drastically reducing customer complaint rates to the new Dadawan location in Utrecht._
-
-### 7. [We're hiring souschefs and baristas.⁠ ⁠ Would you like to ...](https://www.google.com/goto?url=CAESZgHEIkXXvuur2sC5h0y9-27LRTnaf_eaFd3LpWFUHGw1tG_b860kZwCPz0PeW8-oOkld_WdXsL8N6Panuy3aWXEGXR85RAWiSuKDEh4_k4ecsJmy7A70cTjxXEdZIkQqlWCF48Sv_g&gsessionid=QlfFxm3lUTZRd9RONSJYO2B8E_9Qow3Z6nsp7pjeJz2W76Jipw9nqA) — **90/100**
-- **Track:** Horeca & Hospitality Operations (Netherlands)
-- **Why it fits:** This barista vacancy in Amsterdam directly matches her hospitality track, location preferences, and customer-facing operational experience.
-- **Resume hook:** _Leveraging strong client-facing communication and fast-paced customer operations from my 3-5 years of hospitality experience to deliver exceptional service as a barista at Dak Coffee Roasters._
-
-### 8. [Job search](https://www.academictransfer.com/en/jobs/?organisation=184) — **85/100**
+### 5. [TalentPool360 is hiring an Instructional Designer](https://www.google.com/goto?url=CAESZgHEIkXX2lKkZ9D7wvNWXG-PeCjZ6HZNixiTWNbw88DIEH2-nIw8TZfubayBsiXAGlAr_g7Cj7lsiSZukLCOcD2q-paVyi7XeqlIK_YN_t9FNmnxIwYBKe62b7YvnvP_SFarYYxAaQ&gsessionid=BA7w1DWSlaxReNuIOCNCsEnbmg9PA4APhuRnWcyTx3N9tEFV80AFng) — **85/100**
 - **Track:** Learning & Development, Organizational Development & Curriculum
-- **Why it fits:** This role focuses on learning innovation and engagement in the Netherlands, directly aligning with her expertise in educational curriculum and instructional design.
-- **Resume hook:** _Leveraging my MS in Education from Johns Hopkins and 3-5 years of experience in instructional design and LMS management, I am eager to drive impactful learning innovations and stakeholder engagement at ESPhil._
+- **Why it fits:** This instructional designer role in Indonesia aligns well with her 3-5 years of experience in curriculum development and learning management systems.
+- **Resume hook:** _Leveraging my MS in Education from Johns Hopkins and expertise in ADDIE and LMS administration to design impactful online learning experiences for TalentPool360._
 
-### 9. [Supply Chain Coordinator I job in Horsham, United Kingdom](https://jobs.thermofisher.com/global/en/job/R-01378276/Supply-Chain-Coordinator-I) — **85/100**
+### 6. [Supply Chain Coordinator I job in Horsham, United Kingdom](https://jobs.thermofisher.com/global/en/job/R-01378276/Supply-Chain-Coordinator-I) — **85/100**
 - **Track:** Junior Supply Chain & Supply Chain Medewerker
-- **Why it fits:** This mid-level supply chain coordinator role in the United Kingdom matches her 3-5 years of operational supply chain experience and cross-functional logistics support background.
-- **Resume hook:** _Leveraging 3-5 years of operational supply chain experience and SAP Fiori expertise to streamline inventory coordination and logistics support as a Supply Chain Coordinator I._
+- **Why it fits:** This mid-level supply chain coordinator role in the UK matches her 3-5 years of operational logistics and inventory coordination experience.
+- **Resume hook:** _Leveraging 3-5 years of operational supply chain experience and cross-functional logistics coordination to drive efficient execution at Thermo Fisher Scientific._
 
-### 10. [Supply Chain Coordinator - Inventory & Freight (AU, UK, US)](https://apply.workable.com/twoconnect-careers/j/E2F9DE447F/apply/) — **85/100**
+### 7. [Supply Chain Coordinator - Inventory & Freight (AU, UK, US)](https://apply.workable.com/twoconnect-careers/j/E2F9DE447F/apply/) — **85/100**
 - **Track:** Junior Supply Chain & Supply Chain Medewerker
-- **Why it fits:** This mid-level supply chain coordinator role aligns with her 3-5 years of operational experience and geographic eligibility including Indonesia and the Caribbean Netherlands.
-- **Resume hook:** _Leveraging 3-5 years of operational supply chain experience, inventory coordination, and SAP Fiori expertise to optimize freight and inventory workflows._
+- **Why it fits:** This mid-level supply chain coordinator role aligns with her 3-5 years of operational experience and inventory coordination skills while being accessible to candidates in Indonesia and the Netherlands.
+- **Resume hook:** _Leveraging 3-5 years of operational supply chain experience and SAP inventory coordination to optimize freight and inventory workflows for this coordinator position._
 
-### 11. [Logistics Coordinator at 3M Company](https://www.google.com/goto?url=CAESjAEBxCJF1z7-lv3MDKaijzixmf0w6AFZ6r3zIoHwlGUlFPK3oVfsq5nqS32PxT3O7uS_UQwSR6j-9gV6KZ3UTKqKiS8CIewhgTfI2P3SA9zlXVlIMisoaaBpznR3OIiCQPVjUV9mPOnSNFraCnmPz9YB2qfJ8N-2FcGl3JWGzflvWpnqjN8R2VCEKIIVUA&gsessionid=HZ8sqHruNHDaEUcir4bO2Dstzkqf9h3avZ9pLj4wy_QbihTLh4ZTHA) — **85/100**
+### 8. [Supply Planner PH](https://www.google.com/goto?url=CAESdwHEIkXXfqqt9vOnqXPbPBGkN3xAZZ0YD4h1fifUtCQOIJwRpQIUD9g6zgmvFK2qdYLHj5VJeQv6m9AMjP56Q19KhQG-KyaleW1DMHUPwM25cYqMWsSh_BDxDDUxZfF-PgzxdxVFUOdF0W4bANhBGZH-0SvJxaGO&gsessionid=Br1hp2QGsPT6IL7nnGtTtSnlF8ofUDIP5P8Tvwsoj0_1xJaCxZN86A) — **85/100**
 - **Track:** Junior Supply Chain & Supply Chain Medewerker
-- **Why it fits:** This role matches her 3-5 years of operational experience and directly aligns with her SAP system background in supply chain and logistics coordination.
-- **Resume hook:** _Leveraging hands-on SAP and inventory coordination experience to streamline logistics operations and support cross-functional supply chain efficiency at 3M Company._
+- **Why it fits:** This mid-level supply planning role aligns well with Iftinan's 3-5 years of operational supply chain experience and ERP familiarity.
+- **Resume hook:** _Leveraging my 3-5 years of operational supply chain experience and SAP training, I excel at monitoring key performance indicators and optimizing inventory coordination._
 
-### 12. [OUCRU Indonesia Job Vacancy: Project Coordinator, Jakarta](https://www.google.com/goto?url=CAESjAEBxCJF16SVbYvHInU-OYXkq999wdV4HeEPCVzZOX_lh5-7cy3frz8vRi-iIt1bg2M679lNOlEwYEFE4DLZfTzqJFdaNbg5ki7dNxffRzS9dy5nC-yL3mcvJja2JpsgVVuCgjkgKt4iZYXgxEGDUV1bCfWL3eLrIdwjA6Kfzr6NAcP6lK_EQTGF_KG_IA&gsessionid=LkJpWBo10uoJZIw002cHghRkTs4UdYKIq_lz4RQDQVcOZn8Diucvqg) — **85/100**
+### 9. [MPS Planning Engineer - MR Systems job in Best, Noord- ...](https://www.google.com/goto?url=CAESngEBxCJF1-qrz0dTmovkI1xVKqdWVdQbN5qyrCWh79MJQCTUs5BJNQibF8yXcdiZbHNfc7BO1CYn6hPJ4yDO505fwBkyKAHBV2aXPKVGz9_q38jsUSv5PjIl8dzb5kD9sCYHdpkTv8ajiJMtqhNmzTNGuDsBB-E_Ioppds91sgt5RTxtF_lyI_yEljG-QV9mF8OUHiKF9Xk1knhvjDk5-Q&gsessionid=Br1hp2QGsPT6IL7nnGtTtSnlF8ofUDIP5P8Tvwsoj0_1xJaCxZN86A) — **85/100**
+- **Track:** Junior Supply Chain & Supply Chain Medewerker
+- **Why it fits:** This MPS Planning Engineer role at Philips is located in the Netherlands, matches her mid-level experience bracket, and directly requires SAP supply chain skills.
+- **Resume hook:** _Leverages 3-5 years of operational supply chain experience and SAP Fiori training to optimize MPS planning and inventory coordination at Philips._
+
+### 10. [🔵 WE'RE HIRING 🔵 Job Placement Officer (Jakarta) ...](https://www.instagram.com/p/DhRfqf6BSD7/) — **85/100**
 - **Track:** School Administration & International NGO / MDB Programs
-- **Why it fits:** This project coordinator role in Jakarta aligns well with her 3-5 years of experience in program coordination, donor operations, and international institutional contexts in Indonesia.
-- **Resume hook:** _Leveraging my background in international NGO program coordination, cross-institutional event management, and stakeholder engagement to successfully drive OUCRU Indonesia's project initiatives._
+- **Why it fits:** This Program Coordinator role in Jakarta aligns well with Iftinan's 3-5 years of experience in NGO program operations and cross-institutional coordination.
+- **Resume hook:** _Leveraging her MS in Education from Johns Hopkins and background in NGO program coordination, Iftinan excels at managing donor operations and executing impactful community initiatives in Jakarta._
 
-### 13. [Finance and Operations Associate - Contractor](https://reliefweb.int/job/4243310/finance-and-operations-associate-contractor) — **85/100**
-- **Track:** School Administration & International NGO / MDB Programs
-- **Why it fits:** This remote finance and operations associate role aligns well with her 3-5 years of experience in donor operations, grant management, and administrative coordination within international contexts.
-- **Resume hook:** _Leveraging my background in international program administration, Salesforce grant operations, and cross-institutional event coordination to efficiently support financial and operational workflows._
+### 11. [🇳🇱🇩🇪 Hospitality job opportunities in the Netherlands and ...](https://www.facebook.com/groups/818947741491432/posts/30068890736070411/) — **85/100**
+- **Track:** Horeca & Hospitality Operations
+- **Why it fits:** This hospitality role in the Netherlands aligns directly with Iftinan's geographic preference and operational background in customer-facing environments.
+- **Resume hook:** _Leveraging 3-5 years of fast-paced customer operations and proven complaint resolution to deliver exceptional guest experiences in Netherlands hospitality settings._
 
-### 14. [15 barista vacatures in Rotterdam | 22 december 2026](https://www.nationalevacaturebank.nl/vacatures/functie/barista/in-rotterdam) — **85/100**
+### 12. [We're hiring souschefs and baristas.⁠ ⁠ Would you like to ...](https://www.google.com/goto?url=CAESZgHEIkXX7la_mTSVq4I0T9DFMKnZ2bGeGGNJMNmG0lS7kEQQrH8EbH6l6S-G0lk8QSGWph4NekDH0wwkOW5FzWjlQGUElpJNOvHl4OgaJUXPCucBRUHGmq19MkUsg9f_ELf0gV_vQw&gsessionid=n2w698Sq5ZDMBNxG4rqunXUktnEeoYR8T0oDthweefuJ7rO7tl8wrw) — **85/100**
 - **Track:** Horeca & Hospitality Operations (Netherlands)
-- **Why it fits:** This barista and hospitality role in Rotterdam matches her location, language abilities, and customer operations experience.
-- **Resume hook:** _Leveraging strong client-facing communication and fast-paced customer service skills to deliver exceptional beverage and hospitality operations in Rotterdam._
+- **Why it fits:** This barista vacancy is located in Amsterdam, matching her target region and hospitality operations track.
+- **Resume hook:** _Leveraging my strong client-facing communication and fast-paced operational background, I deliver exceptional customer experiences as a barista._
 
-### 15. [Supply Chain Coordinator - MorePeople | Lincolnshire](https://www.google.com/goto?url=CAESlgEBxCJF12qwAnR0zrM8ryC_rvYVDTI0n2w6oYoeGE0YGfeqorZXrn2MhZy3sTgsQJ1gWLw-hYj7n2-Hwv0GPByR5I-sKI1utFL3MSooZQq86hza_-BXnbhoUacINjp9CtoQrf4dZFEDm9MT0nOxR8zgo-0O6kR1MR4IrUxZNPNqm6rS4DOOuMSDTFdKSXxYGIBF_3tkvGY&gsessionid=n7TQR05iub-sANLrSqrWTNlSlDki1YusC6aaRgDwzvntjBTAWMHSKw) — **75/100**
-- **Track:** Junior Supply Chain & Supply Chain Medewerker
-- **Why it fits:** The role is a mid-level supply chain coordinator position aligning closely with her 3-5 years of operational and inventory coordination experience.
-- **Resume hook:** _Leveraging 3-5 years of operational supply chain experience and SAP Fiori training to streamline inventory coordination and cross-functional logistics at MorePeople._
-
-### 16. [Supply Planner PH](https://www.essity.com/careers/jobs/JOB_POSTING-3-106071/) — **75/100**
-- **Track:** Junior Supply Chain & Supply Chain Medewerker
-- **Why it fits:** This mid-level supply planner role aligns well with Iftinan's 3-5 years of operational experience and familiarity with ERP systems like SAP.
-- **Resume hook:** _Leveraging 3-5 years of operational supply chain experience and SAP training pathways to optimize supply planning and cross-functional logistics._
+### 13. [Project Coordinator - Iraq](https://www.google.com/goto?url=CAESeAHEIkXXyXDxJol5vMm9Tu_SN-D04wFTgoaNfipEn56mUnFTF0Ijl8LciedxzYXCk96JIk4zpRSCsHerCDveNDDpaOaDltNNB5Ac_-7t_yPPSOjv_5GP7BBgY2z3N9ghqxUuCvQ-zHWzQAJiWXsJjz0Fcqn8G-2krQ&gsessionid=CIzlZVkIRLej_x70OMfW8fmOgWnuNwmoqaws7FNhd0gzYVKrU_V-9Q) — **75/100**
+- **Track:** School Administration & International NGO / MDB Programs
+- **Why it fits:** This project coordinator role aligns well with her 3-5 years of experience in managing community and donor-backed programs.
+- **Resume hook:** _Leveraging my background in cross-institutional project stewardship and grant operations to effectively coordinate livelihoods and confidence-building initiatives._
